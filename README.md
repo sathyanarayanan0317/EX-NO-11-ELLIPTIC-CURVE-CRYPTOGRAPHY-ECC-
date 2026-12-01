@@ -1,4 +1,6 @@
 # EX-NO-11-ELLIPTIC-CURVE-CRYPTOGRAPHY-ECC
+## Name: M. Sathyanarayanan
+## Register no.: 212224040300
 
 ## Aim:
 To Implement ELLIPTIC CURVE CRYPTOGRAPHY(ECC)
@@ -23,7 +25,7 @@ To Implement ELLIPTIC CURVE CRYPTOGRAPHY(ECC)
 5. Security: ECC’s security relies on the Elliptic Curve Discrete Logarithm Problem (ECDLP), making it highly secure with shorter key lengths compared to traditional methods like RSA.
 
 ## Program:
-``` c
+````
 #include <stdio.h>
 typedef struct {
     long long int x, y;
@@ -111,12 +113,12 @@ int main() {
 
     return 0;
 }
-```
+````
 
 
 ## Output:
 
-<img width="713" height="356" alt="image" src="https://github.com/user-attachments/assets/1c4cac38-b9ad-4578-8974-60294b1b9358" />
+<img width="895" height="342" alt="image" src="https://github.com/user-attachments/assets/2862b4f3-391e-4a95-9bf1-ace17b46f6be" />
 
 ## Result:
 The program is executed successfully
